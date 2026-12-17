@@ -1,5 +1,16 @@
+import Navbar from "./components/Navbar";
+import Content from "./components/Content";
+import Footer from "./components/Footer";
+import "./App.css";
+
 const App = () => {
-  return <div>Hello World</div>;
+  return (
+    <>
+      <Navbar />
+      <Content />
+      <Footer />
+    </>
+  );
 };
 
 export default App;
