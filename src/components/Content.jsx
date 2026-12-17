@@ -1,13 +1,13 @@
 const Content = () => {
   return (
-    <main className=" bg-white text-slate-700 mx-auto">
-      <header className="border-b-4 border-amber-400 bg-slate-900 px-4 py-10 text-center sm:py-16 w-full">
-        <h1 className="mx-auto max-w-3xl text-3xl font-bold text-white sm:text-4xl">
+    <main className="bg-white text-slate-700 container mx-auto px-4">
+      <header className="py-10 text-center sm:py-16 w-full">
+        <h1 className="text-3xl font-bold text-black sm:text-4xl">
           Why We Are the Best Partfinder<sup>®</sup> for You
         </h1>
       </header>
 
-      <article className="mx-auto max-w-3xl space-y-5 px-4 py-8 text-base leading-relaxed sm:py-12 sm:text-lg">
+      <article className="space-y-5 py-8 text-base leading-relaxed sm:py-12 sm:text-lg">
         <p>
           Finding a part for your car or van is an extremely hassling and pricey
           process, which can end up being a nasty piece of work that you don't
@@ -38,7 +38,7 @@ const Content = () => {
           whole process is ultra-simple. All you need to do is:
         </p>
 
-        <ol className="list-decimal space-y-2 pl-6 font-medium text-slate-900 marker:font-bold marker:text-amber-600">
+        <ol className="list-decimal space-y-2 pl-6">
           <li>Select your car.</li>
           <li>Choose what kind of part you want.</li>
           <li>Fill in the contact details to get quotes.</li>
@@ -88,15 +88,14 @@ const Content = () => {
         <p>
           The portal is designed to be very user-friendly. After all, it has
           been made for you so that you can find the best deal for yourself. Are
-          you ready?
+          you ready?{" "}
+          <a
+            href="#"
+            className="inline-block font-bold text-blue-700 uppercase"
+          >
+            Find a Part
+          </a>
         </p>
-
-        <a
-          href="https://www.thepartfinder.ae/"
-          className="inline-block rounded-md bg-amber-400 px-8 py-3 font-bold text-slate-900 transition-colors hover:bg-amber-300 focus:outline-none focus-visible:ring-4 focus-visible:ring-slate-900"
-        >
-          FIND A PART
-        </a>
       </article>
     </main>
   );
