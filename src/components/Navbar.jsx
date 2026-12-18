@@ -1,8 +1,10 @@
+import { Link } from "react-router-dom";
+
 const Navbar = () => {
   return (
     <nav className="w-full bg-white">
       <div className="flex h-15 items-center justify-between container">
-        <a href="/">
+        <Link to="/">
           <img
             src={
               "https://www.thepartfinder.ae/assets/website/pf-uae/images/logo.webp"
@@ -10,21 +12,21 @@ const Navbar = () => {
             alt="Partfinder UAE"
             className="h-12.5 w-auto"
           />
-        </a>
+        </Link>
 
         <div className="flex items-center gap-2.5">
-          <button
+          {/* <button
             type="button"
-            className="h-9.5 w-43.75 rounded-full bg-[#a3a3a3] text-sm font-semibold text-white hover:bg-[#8f8f8f]"
+            className="h-9.5 w-43.75 rounded-full bg-[#a3a3a3] text-sm font-semibold text-white hover:bg-[#8f8f8f] "
           >
             Supplier Login
-          </button>
-          <button
-            type="button"
-            className="h-9.5 w-43.75 rounded-full bg-[#e57124] text-sm font-semibold text-white hover:bg-[#cf631b]"
+          </button> */}
+          <Link
+            to={"/privacy"}
+            className="h-9.5 w-43.75 rounded-full bg-[#e57124] text-sm font-semibold text-white hover:bg-[#cf631b] text-center  content-center"
           >
-            Become a Supplier
-          </button>
+            Privacy
+          </Link>
         </div>
       </div>
     </nav>
