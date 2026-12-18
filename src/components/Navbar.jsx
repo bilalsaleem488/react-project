@@ -1,7 +1,7 @@
 const Navbar = () => {
   return (
-     <nav className="w-full min-w-325 bg-white">
-      <div className="flex h-15 items-center justify-between pl-15.5 pr-19">
+     <nav className="w-full bg-white">
+      <div className="flex h-15 items-center justify-between container px-7">
         <a href="/">
         <img src={'https://www.thepartfinder.ae/assets/website/pf-uae/images/logo.webp'} alt="Partfinder UAE" className="h-12.5 w-auto" />
         </a>

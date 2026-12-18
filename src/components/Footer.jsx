@@ -1,9 +1,9 @@
 const Footer = () => {
   return (
     <footer className="w-full bg-[#353b43] text-[#d9dbde]">
-      <div className="mx-auto grid max-w-336.5 grid-cols-1 gap-10 px-6 py-10 sm:grid-cols-2 lg:grid-cols-4 lg:gap-8 lg:px-22.5">
+      <div className="mx-auto grid grid-cols-1  px-7 py-10 sm:grid-cols-2 lg:grid-cols-4 ">
         <div>
-          <img src={'https://www.thepartfinder.ae/assets/website/pf-uae/images/logo-footer.webp'} alt="Partfinder UAE" className="h-12.5 w-auto" />
+          <img src={'https://www.thepartfinder.ae/assets/website/pf-uae/images/logo-footer.webp'} alt="Partfinder UAE" className="h-12.5 " />
           <p className="mt-4 max-w-70 text-sm italic leading-5.5 text-white">
             Partfinder<sup>®</sup> is an officially registered UAE trademark
             (Class 35). The only authentic and official Partfinder<sup>®</sup>{" "}
