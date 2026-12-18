@@ -1,9 +1,15 @@
 const Navbar = () => {
   return (
-     <nav className="w-full bg-white">
-      <div className="flex h-15 items-center justify-between container px-7">
+    <nav className="w-full bg-white">
+      <div className="flex h-15 items-center justify-between container">
         <a href="/">
-        <img src={'https://www.thepartfinder.ae/assets/website/pf-uae/images/logo.webp'} alt="Partfinder UAE" className="h-12.5 w-auto" />
+          <img
+            src={
+              "https://www.thepartfinder.ae/assets/website/pf-uae/images/logo.webp"
+            }
+            alt="Partfinder UAE"
+            className="h-12.5 w-auto"
+          />
         </a>
 
         <div className="flex items-center gap-2.5">
@@ -22,7 +28,7 @@ const Navbar = () => {
         </div>
       </div>
     </nav>
-  )
-}
+  );
+};
 
-export default Navbar
+export default Navbar;

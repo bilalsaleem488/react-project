@@ -1,6 +1,6 @@
 const Content = () => {
   return (
-    <main className="bg-white text-slate-700 container mx-auto px-7">
+    <main className="bg-white text-slate-700 container">
       <header className="py-10 text-center sm:py-16 w-full">
         <h1 className="text-3xl font-bold text-black sm:text-4xl">
           Why We Are the Best Partfinder<sup>®</sup> for You
