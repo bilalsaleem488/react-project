@@ -1,19 +1,20 @@
 import { BrowserRouter, Route, Routes } from "react-router-dom";
-import Navbar from "./components/Navbar";
-import Footer from "./components/Footer";
 import Home from "./pages/Home";
 import Privacy from "./pages/Privacy";
 import "./App.css";
+import Layout from "./components/Layout";
+import Pagenotfound from "./components/Pagenotfound";
 
 const App = () => {
   return (
     <BrowserRouter>
-      <Navbar />
       <Routes>
-        <Route path="/" element={<Home />} />
-        <Route path="/privacy" element={<Privacy />} />
+        <Route element={<Layout />}>
+          <Route path="/" element={<Home />} />
+          <Route path="/privacy" element={<Privacy />} />
+        </Route>
+        <Route path="*" element={<Pagenotfound />} />
       </Routes>
-      <Footer />
     </BrowserRouter>
   );
 };

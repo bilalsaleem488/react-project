@@ -1,3 +1,5 @@
+import { Link } from "react-router-dom";
+
 const Content = () => {
   return (
     <main className="bg-white text-slate-700 container">
@@ -89,12 +91,12 @@ const Content = () => {
           The portal is designed to be very user-friendly. After all, it has
           been made for you so that you can find the best deal for yourself. Are
           you ready?{" "}
-          <a
-            href="#"
+          <Link
+            to="/"
             className="inline-block font-bold text-blue-700 uppercase"
           >
             Find a Part
-          </a>
+          </Link>
         </p>
       </article>
     </main>
