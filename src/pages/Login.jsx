@@ -28,7 +28,7 @@ const Login = () => {
             type="text"
             placeholder="Username"
             aria-label="Username"
-            className="h-10 min-w-0 flex-1 rounded-r-sm bg-[#e8f0fe] px-3 text-xs text-black outline-none focus:ring-2 focus:ring-[#ff9600]"
+            className="h-10 min-w-0 flex-1 rounded-r-sm bg-[#e8f0fe] px-3 text-md text-black outline-none  ring-2 ring-[#e8f0fe] focus:ring-2 focus:ring-[#ff9600]"
           />
         </div>
 
@@ -50,7 +50,7 @@ const Login = () => {
             type="password"
             placeholder="Password"
             aria-label="Password"
-            className="h-10 min-w-0 flex-1 rounded-r-sm bg-[#e8f0fe] px-3 text-xs text-black outline-none focus:ring-2 focus:ring-[#ff9600]"
+            className="h-10 min-w-0 flex-1 rounded-r-sm bg-[#e8f0fe] px-3 text-md text-black outline-none ring-2 ring-[#e8f0fe] focus:ring-2 focus:ring-[#ff9600]"
           />
         </div>
 
