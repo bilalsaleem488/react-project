@@ -1,6 +1,6 @@
 const Login = () => {
   return (
-    <main className="flex min-h-screen items-center justify-center bg-[#2f3541] px-4 py-8 font-[Arial,Helvetica,sans-serif]">
+    <main className="flex min-h-screen items-center justify-center bg-[#2f3541] px-4 py-8">
       <div className="w-full max-w-95">
         <img
           src={
