@@ -1,10 +1,10 @@
 import { BrowserRouter, Route, Routes } from "react-router-dom";
 import Home from "./pages/Home";
 import Privacy from "./pages/Privacy";
-import "./App.css";
 import Layout from "./components/Layout";
 import Pagenotfound from "./components/Pagenotfound";
 import Login from "./pages/Login";
+import "./App.css";
 
 const App = () => {
   return (
