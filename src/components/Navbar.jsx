@@ -15,12 +15,12 @@ const Navbar = () => {
         </Link>
 
         <div className="flex items-center gap-2.5">
-          {/* <button
-            type="button"
-            className="h-9.5 w-43.75 rounded-full bg-[#a3a3a3] text-sm font-semibold text-white hover:bg-[#8f8f8f] "
+          <Link
+            to={"/login"}
+            className="h-9.5 w-43.75 rounded-full bg-[#a3a3a3] text-sm font-semibold text-white hover:bg-[#8f8f8f] text-center  content-center"
           >
-            Supplier Login
-          </button> */}
+            Login
+          </Link>
           <Link
             to={"/privacy"}
             className="h-9.5 w-43.75 rounded-full bg-[#e57124] text-sm font-semibold text-white hover:bg-[#cf631b] text-center  content-center"

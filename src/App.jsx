@@ -4,6 +4,7 @@ import Privacy from "./pages/Privacy";
 import "./App.css";
 import Layout from "./components/Layout";
 import Pagenotfound from "./components/Pagenotfound";
+import Login from "./pages/Login";
 
 const App = () => {
   return (
@@ -13,6 +14,7 @@ const App = () => {
           <Route path="/" element={<Home />} />
           <Route path="/privacy" element={<Privacy />} />
         </Route>
+        <Route path="/login" element={<Login />} />
         <Route path="*" element={<Pagenotfound />} />
       </Routes>
     </BrowserRouter>
