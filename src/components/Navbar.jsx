@@ -4,7 +4,7 @@ const Navbar = () => {
   return (
     <nav className="w-full bg-white">
       <div className="flex h-15 items-center justify-between container">
-        <Link to="/">
+        <Link to="/home">
           <img
             src={
               "https://www.thepartfinder.ae/assets/website/pf-uae/images/logo.webp"
@@ -19,7 +19,7 @@ const Navbar = () => {
             to={"/login"}
             className="h-9.5 w-43.75 rounded-full bg-[#a3a3a3] text-sm font-semibold text-white hover:bg-[#8f8f8f] text-center  content-center"
           >
-            Login
+            Logout
           </Link>
           <Link
             to={"/privacy"}
