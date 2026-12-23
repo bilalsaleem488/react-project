@@ -1,28 +1,50 @@
+import { useState } from "react";
 import { useNavigate } from "react-router-dom";
+import axios from "axios";
 
 const Login = () => {
+  const [name, setName] = useState("");
+  const [password, setPassword] = useState("");
   const navigate = useNavigate();
+
+  const handleLogin = async (e) => {
+    e.preventDefault();
+
+    // Get users from json-server
+    const response = await axios.get("http://localhost:3000/users");
+
+    // Check if name and password match
+    const user = response.data.find(
+      (user) => user.name === name && user.password === password,
+    );
+
+    if (user) {
+      localStorage.setItem("isLoggedIn", "true");
+      navigate("/home");
+    } else {
+      alert("Wrong username or password!");
+    }
+  };
+
   return (
     <main className="flex min-h-screen items-center justify-center bg-[#2f3541] px-4 py-8">
       <div className="w-full max-w-95">
         <img
-          src={
-            "https://www.thepartfinder.ae/assets/website/pf-uae/images/logo-footer.webp"
-          }
+          src="https://www.thepartfinder.ae/assets/website/pf-uae/images/logo-footer.webp"
           alt="Partfinder UAE"
           className="h-12.5 w-auto block mx-auto"
         />
         <p className="text-neutral-400 mt-5 mb-10 text-center">
           Dear user, log in to access the admin area!
         </p>
-        <form>
+
+        <form onSubmit={handleLogin}>
           <div className="flex h-11.25 items-center rounded bg-[#373d49]">
             <span className="flex w-10.5 shrink-0 justify-center text-[#5c5f66]">
               <svg
                 viewBox="0 0 24 24"
                 fill="currentColor"
                 className="h-3.5 w-3.5"
-                aria-hidden="true"
               >
                 <circle cx="12" cy="7" r="5.5" />
                 <path d="M8.5 11h7v3.5c4 .8 7 2.5 7 4.5v3h-21v-3c0-2 3-3.7 7-4.5z" />
@@ -31,8 +53,9 @@ const Login = () => {
             <input
               type="text"
               placeholder="Username"
-              aria-label="Username"
-              className="h-10 min-w-0 flex-1 rounded-r-sm bg-[#e8f0fe] px-3 text-md text-black outline-none  ring-2 ring-[#e8f0fe] focus:ring-2 focus:ring-[#ff9600]"
+              required
+              onChange={(e) => setName(e.target.value)}
+              className="h-10 min-w-0 flex-1 rounded-r-sm bg-[#e8f0fe] px-3 text-md text-black outline-none ring-2 ring-[#e8f0fe] focus:ring-2 focus:ring-[#ff9600]"
             />
           </div>
 
@@ -42,7 +65,6 @@ const Login = () => {
                 viewBox="0 0 24 24"
                 fill="currentColor"
                 className="h-3.5 w-3.5"
-                aria-hidden="true"
               >
                 <path
                   fillRule="evenodd"
@@ -53,17 +75,14 @@ const Login = () => {
             <input
               type="password"
               placeholder="Password"
-              aria-label="Password"
+              required
+              onChange={(e) => setPassword(e.target.value)}
               className="h-10 min-w-0 flex-1 rounded-r-sm bg-[#e8f0fe] px-3 text-md text-black outline-none ring-2 ring-[#e8f0fe] focus:ring-2 focus:ring-[#ff9600]"
             />
           </div>
 
           <button
             type="submit"
-            onClick={(e) => {
-              e.preventDefault();
-              navigate("/home");
-            }}
             className="mt-5 flex h-12.75 w-full items-center justify-between rounded-sm bg-[#ff9600] pl-5 pr-6 text-sm text-white hover:bg-[#e68700]"
           >
             <span>Login In</span>
@@ -73,7 +92,6 @@ const Login = () => {
               stroke="currentColor"
               strokeWidth="2.5"
               className="h-4 w-4"
-              aria-hidden="true"
             >
               <path d="M9 7V3h12v18H9v-4" />
               <path d="M2 12h13M11 7l5 5-5 5" />
