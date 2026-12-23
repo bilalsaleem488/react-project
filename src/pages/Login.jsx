@@ -2,6 +2,10 @@ import { useState } from "react";
 import { useNavigate } from "react-router-dom";
 import axios from "axios";
 
+const api = axios.create({
+  baseURL: import.meta.env.VITE_API_URL,
+});
+
 const Login = () => {
   const [name, setName] = useState("");
   const [password, setPassword] = useState("");
@@ -9,7 +13,7 @@ const Login = () => {
 
   const handleLogin = async (e) => {
     e.preventDefault();
-    const response = await axios.get("http://localhost:3000/users");
+    const response = await api.get("/users");
     const user = response.data.find(
       (user) => user.name === name && user.password === password,
     );
