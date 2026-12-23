@@ -10,10 +10,8 @@ const Login = () => {
   const handleLogin = async (e) => {
     e.preventDefault();
 
-    // Get users from json-server
     const response = await axios.get("http://localhost:3000/users");
 
-    // Check if name and password match
     const user = response.data.find(
       (user) => user.name === name && user.password === password,
     );

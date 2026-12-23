@@ -4,7 +4,6 @@ const Navbar = () => {
   const navigate = useNavigate();
   const isLoggedIn = localStorage.getItem("isLoggedIn");
 
-  // 1. Protect all pages inside Layout
   if (!isLoggedIn) {
     return <Navigate to="/login" replace />;
   }
