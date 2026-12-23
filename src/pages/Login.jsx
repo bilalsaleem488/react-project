@@ -9,13 +9,10 @@ const Login = () => {
 
   const handleLogin = async (e) => {
     e.preventDefault();
-
     const response = await axios.get("http://localhost:3000/users");
-
     const user = response.data.find(
       (user) => user.name === name && user.password === password,
     );
-
     if (user) {
       localStorage.setItem("isLoggedIn", "true");
       navigate("/home");
@@ -23,7 +20,6 @@ const Login = () => {
       alert("Wrong username or password!");
     }
   };
-
   return (
     <main className="flex min-h-screen items-center justify-center bg-[#2f3541] px-4 py-8">
       <div className="w-full max-w-95">
