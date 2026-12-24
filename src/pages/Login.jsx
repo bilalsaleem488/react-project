@@ -7,7 +7,7 @@ const api = axios.create({
 });
 
 const Login = () => {
-  const [name, setName] = useState("");
+  const [username, setName] = useState("");
   const [password, setPassword] = useState("");
   const navigate = useNavigate();
 
@@ -15,7 +15,7 @@ const Login = () => {
     e.preventDefault();
     const response = await api.get("/users");
     const user = response.data.find(
-      (user) => user.name === name && user.password === password,
+      (user) => user.username === username && user.password === password,
     );
     if (user) {
       localStorage.setItem("isLoggedIn", "true");
@@ -49,6 +49,7 @@ const Login = () => {
               </svg>
             </span>
             <input
+              value={username}
               type="text"
               placeholder="Username"
               required
@@ -71,6 +72,7 @@ const Login = () => {
               </svg>
             </span>
             <input
+              value={password}
               type="password"
               placeholder="Password"
               required
