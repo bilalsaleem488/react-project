@@ -1,9 +1,25 @@
 {
  "users": [
     {
-      "id": "1",
+      "id": 1,
       "username": "bilal",
       "password": "12345"
+    }
+  ],
+  "makes": [
+    {
+      "id":1,
+      "make" : "Audi"
+    },
+     {
+      "id":2,
+      "make" : "BMW"
+    }
+  ],
+  "parts": [
+    {
+      "id":1,
+      "part": "Engine"
     }
   ]
 }
