@@ -11,12 +11,16 @@ const Parts = () => {
     });
   }, []);
   return (
-    <>
-         <h2 className="text-center text-3xl font-medium">Popular Car Spare Parts in UAE</h2>
-      {parts.map((part) => (
-        <Part key={part.id} partdata={part} />
-      ))}
-    </>
+    <section className="parts">
+      <h2 className="text-center text-3xl font-medium">
+        Popular Car Spare Parts in UAE
+      </h2>
+      <div className="mx-auto grid max-w-6xl grid-cols-2 gap-4 p-4 md:grid-cols-4">
+        {parts.map((part) => (
+          <Part key={part.id} partdata={part} />
+        ))}
+      </div>
+    </section>
   );
 };
 

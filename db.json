@@ -9,26 +9,94 @@
 
   "makes": [
     {
-      "id":1,
-      "make" : "Audi"
+      "id": 1,
+      "image": "/assets/makes-images/hyundai.png",
+      "make": "Hyundai"
     },
-     {
-      "id":2,
-      "make" : "BMW"
+    {
+      "id": 2,
+      "image": "/assets/makes-images/kia.png",
+      "make": "Kia"
+    },
+    {
+      "id": 3,
+      "image": "/assets/makes-images/toyota.png",
+      "make": "Toyota"
+    },
+    {
+      "id": 4,
+      "image": "/assets/makes-images/nissan.png",
+      "make": "Nissan"
+    },
+    {
+      "id": 5,
+      "image": "/assets/makes-images/honda.png",
+      "make": "Honda"
+    },
+    {
+      "id": 6,
+      "image": "/assets/makes-images/mitsubishi.png",
+      "make": "Mitsubishi"
+    },
+    {
+      "id": 7,
+      "image": "/assets/makes-images/ford.png",
+      "make": "Ford"
+    },
+    {
+      "id": 8,
+      "image": "/assets/makes-images/chevrolet.png",
+      "make": "Chevrolet"
     }
   ],
 
   "parts": [
-    {
-      "id":1,
+   {
+      "id": 1,
+      "image": "/assets/parts-images/engine.png",
       "part": "Engine"
+    },
+    {
+      "id": 2,
+      "image": "/assets/parts-images/automatic-transmission-and-gearbox.png",
+      "part": "Gearbox"
+    },
+    {
+      "id": 3,
+      "image": "/assets/parts-images/headlight.png",
+      "part": "Headlight"
+    },
+    {
+      "id": 4,
+      "image": "/assets/parts-images/radiator-and-condenser.png",
+      "part": "Radiator"
+    },
+    {
+      "id": 5,
+      "image": "/assets/parts-images/bumper.png",
+      "part": "Bumper"
+    },
+    {
+      "id": 6,
+      "image": "/assets/parts-images/alternator.png",
+      "part": "Alternator"
+    },
+    {
+      "id": 7,
+      "image": "/assets/parts-images/air-conditioning-compressor.png",
+      "part": "AC Compressor"
+    },
+    {
+      "id": 8,
+      "image": "/assets/parts-images/door-mirror-wing-mirror.png",
+      "part": "Side Mirror"
     }
   ],
   
   "listings": [
     {
       "id": 1,
-      "image": "/assets/makes/engine.jpg",
+      "image": "/assets/listing-images/engine.jpg",
       "price": "AED 4,500",
       "title": "Hyundai Solaris 2017 Engine",
       "availability": "In Stock",
@@ -38,7 +106,7 @@
     },
     {
       "id": 2,
-      "image": "/assets/makes/automatic-transmission-and-gearbox.jpg",
+      "image": "/assets/listing-images/automatic-transmission-and-gearbox.jpg",
       "price": "AED 2,800",
       "title": "Hyundai Accent 2016 Gearbox",
       "availability": "In Stock",
@@ -48,7 +116,7 @@
     },
     {
       "id": 3,
-      "image": "/assets/makes/headlight.jpg",
+      "image": "/assets/listing-images/headlight.jpg",
       "price": "AED 650",
       "title": "Hyundai Elantra 2018 Headlight",
       "availability": "In Stock",
@@ -58,7 +126,7 @@
     },
     {
       "id": 4,
-      "image": "/assets/makes/radiator-and-condenser.jpg",
+      "image": "/assets/listing-images/radiator-and-condenser.jpg",
       "price": "AED 450",
       "title": "Kia Rio 2017 Radiator",
       "availability": "Out of Stock",
@@ -68,7 +136,7 @@
     },
     {
       "id": 5,
-      "image": "/assets/makes/bumper.jpg",
+      "image": "/assets/listing-images/bumper.jpg",
       "price": "AED 900",
       "title": "Kia Cerato 2019 Front Bumper",
       "availability": "In Stock",
@@ -78,7 +146,7 @@
     },
     {
       "id": 6,
-      "image": "/assets/makes/alternator.jpg",
+      "image": "/assets/listing-images/alternator.jpg",
       "price": "AED 400",
       "title": "Toyota Yaris 2018 Alternator",
       "availability": "In Stock",
@@ -88,7 +156,7 @@
     },
     {
       "id": 7,
-      "image": "/assets/makes/air-conditioning-compressor.jpg",
+      "image": "/assets/listing-images/air-conditioning-compressor.jpg",
       "price": "AED 550",
       "title": "Toyota Corolla 2019 AC Compressor",
       "availability": "In Stock",
@@ -98,7 +166,7 @@
     },
     {
       "id": 8,
-      "image": "/assets/makes/door-mirror-wing-mirror.jpg",
+      "image": "/assets/listing-images/door-mirror-wing-mirror.jpg",
       "price": "AED 300",
       "title": "Nissan Sunny 2020 Side Mirror",
       "availability": "In Stock",
@@ -107,5 +175,4 @@
       "warranty": "Ask Supplier"
     }
   ]
-
 }

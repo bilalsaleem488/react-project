@@ -11,12 +11,16 @@ const Makes = () => {
     });
   }, []);
   return (
-    <>
-         <h2 className="text-center text-3xl font-medium">Find Spare Parts by Make</h2>
-      {make.map((make) => (
-        <Make key={make.id} makedata={make} />
-      ))}
-    </>
+    <section className="make">
+      <h2 className="text-center text-3xl font-medium">
+        Find Spare Parts by Make
+      </h2>
+      <div className="mx-auto grid max-w-6xl grid-cols-2 gap-4 p-4 md:grid-cols-4">
+        {make.map((make) => (
+          <Make key={make.id} makedata={make} />
+        ))}
+      </div>
+    </section>
   );
 };
 
