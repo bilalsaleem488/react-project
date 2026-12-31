@@ -13,7 +13,7 @@ const Navbar = () => {
   };
   return (
     <nav className="w-full bg-white">
-      <div className="flex h-15 items-center justify-between container">
+      <div className="mx-auto max-w-6xl flex h-15 items-center justify-between container">
         <Link to="/home">
           <img
             src={

@@ -1,7 +1,7 @@
 const Footer = () => {
   return (
     <footer className="w-full bg-[#353b43] text-[#d9dbde]">
-      <div className="container grid grid-cols-1 gap-8 py-10 sm:grid-cols-2 lg:grid-cols-[1.6fr_1fr_1fr_1fr]">
+      <div className="mx-auto max-w-6xl grid grid-cols-1 gap-8 py-10 sm:grid-cols-2 lg:grid-cols-[1.6fr_1fr_1fr_1fr]">
         <div>
           <img
             src={

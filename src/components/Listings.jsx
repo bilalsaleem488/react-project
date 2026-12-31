@@ -4,16 +4,17 @@ import { getListingsApi } from "../api/Api";
 
 const Listings = () => {
   const [listings, setListings] = useState([]);
-  useEffect(() => {}, [
+  useEffect(() => {
     getListingsApi().then((response) => {
-      console.log("Listings api response is", response);
       return setListings(response.data);
-    }),
-  ]);
+    });
+  }, []);
   return (
-    <section className="listings">
-      <h2 className="text-center text-3xl font-medium">Discover the Best Prices on Auto Spare Parts for Sale</h2>
-      <div className="mx-auto grid max-w-7xl grid-cols-1 gap-5 p-4 sm:grid-cols-2 lg:grid-cols-4 ">
+    <section className="listings mx-auto grid max-w-6xl py-10">
+      <h2 className="text-center font-medium pb-3 text-2xl md:text-3xl lg:text-4xl">
+        Discover the Best Prices on Auto Spare Parts for Sale
+      </h2>
+      <div className="grid grid-cols-1 gap-5 p-4 sm:grid-cols-2 lg:grid-cols-4 md:grid-cols-3 ">
         {listings.map((listing) => (
           <Listing key={listing.id} listingsdata={listing} />
         ))}

@@ -1,17 +1,17 @@
 const Hero = () => {
   return (
     <section className="w-full bg-linear-to-b from-gray-100 to-gray-300 px-4 pb-10 pt-3 font-sans">
-      <h1 className="mb-4 text-center text-4xl font-medium text-black">
+      <h1 className="mb-4 text-center text-2xl lg:text-4xl md:text-3xl font-medium text-black">
         Auto Spare Parts for Sale in UAE
       </h1>
 
-      <div className="container flex flex-col items-center gap-8 lg:flex-row lg:items-start lg:justify-center">
+      <div className="mx-auto max-w-6xl flex flex-col items-center gap-8 lg:flex-row lg:items-start lg:justify-center">
         {/* Search card */}
         <form className="w-full max-w-md rounded border-2 border-[#e57124] bg-white px-4 pb-4 pt-4 shadow-lg">
           <p className="text-center text-sm text-black">100% FREE</p>
-          <h2 className="mb-4 text-center text-2xl font-bold text-[#e57124]">
+          <strong className="mb-4 text-center text-2xl font-bold text-[#e57124]">
             Search Your Part Here
-          </h2>
+          </strong>
 
           <div className="flex flex-col gap-4">
             {/* Make */}
