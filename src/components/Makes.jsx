@@ -12,6 +12,7 @@ const Makes = () => {
   }, []);
   return (
     <>
+         <h2 className="text-center text-3xl font-medium">Find Spare Parts by Make</h2>
       {make.map((make) => (
         <Make key={make.id} makedata={make} />
       ))}

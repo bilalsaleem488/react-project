@@ -12,6 +12,7 @@ const Parts = () => {
   }, []);
   return (
     <>
+         <h2 className="text-center text-3xl font-medium">Popular Car Spare Parts in UAE</h2>
       {parts.map((part) => (
         <Part key={part.id} partdata={part} />
       ))}

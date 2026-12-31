@@ -9,3 +9,6 @@ export const getMakesApi = () => {
 export const getPartsApi = () => {
   return api.get("/parts");
 };
+export const getListingsApi = () => {
+  return api.get("/listings");
+};

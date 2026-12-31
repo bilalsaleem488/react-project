@@ -6,6 +6,7 @@
       "password": "12345"
     }
   ],
+
   "makes": [
     {
       "id":1,
@@ -16,10 +17,95 @@
       "make" : "BMW"
     }
   ],
+
   "parts": [
     {
       "id":1,
       "part": "Engine"
     }
+  ],
+  
+  "listings": [
+    {
+      "id": 1,
+      "image": "/assets/makes/engine.jpg",
+      "price": "AED 4,500",
+      "title": "Hyundai Solaris 2017 Engine",
+      "availability": "In Stock",
+      "condition": "Used",
+      "delivery": "Available",
+      "warranty": "Ask Supplier"
+    },
+    {
+      "id": 2,
+      "image": "/assets/makes/automatic-transmission-and-gearbox.jpg",
+      "price": "AED 2,800",
+      "title": "Hyundai Accent 2016 Gearbox",
+      "availability": "In Stock",
+      "condition": "Used",
+      "delivery": "Available",
+      "warranty": "Ask Supplier"
+    },
+    {
+      "id": 3,
+      "image": "/assets/makes/headlight.jpg",
+      "price": "AED 650",
+      "title": "Hyundai Elantra 2018 Headlight",
+      "availability": "In Stock",
+      "condition": "Used",
+      "delivery": "Available",
+      "warranty": "Ask Supplier"
+    },
+    {
+      "id": 4,
+      "image": "/assets/makes/radiator-and-condenser.jpg",
+      "price": "AED 450",
+      "title": "Kia Rio 2017 Radiator",
+      "availability": "Out of Stock",
+      "condition": "Used",
+      "delivery": "Available",
+      "warranty": "Ask Supplier"
+    },
+    {
+      "id": 5,
+      "image": "/assets/makes/bumper.jpg",
+      "price": "AED 900",
+      "title": "Kia Cerato 2019 Front Bumper",
+      "availability": "In Stock",
+      "condition": "Used",
+      "delivery": "Available",
+      "warranty": "Ask Supplier"
+    },
+    {
+      "id": 6,
+      "image": "/assets/makes/alternator.jpg",
+      "price": "AED 400",
+      "title": "Toyota Yaris 2018 Alternator",
+      "availability": "In Stock",
+      "condition": "Used",
+      "delivery": "Available",
+      "warranty": "Ask Supplier"
+    },
+    {
+      "id": 7,
+      "image": "/assets/makes/air-conditioning-compressor.jpg",
+      "price": "AED 550",
+      "title": "Toyota Corolla 2019 AC Compressor",
+      "availability": "In Stock",
+      "condition": "Used",
+      "delivery": "Available",
+      "warranty": "Ask Supplier"
+    },
+    {
+      "id": 8,
+      "image": "/assets/makes/door-mirror-wing-mirror.jpg",
+      "price": "AED 300",
+      "title": "Nissan Sunny 2020 Side Mirror",
+      "availability": "In Stock",
+      "condition": "Used",
+      "delivery": "Available",
+      "warranty": "Ask Supplier"
+    }
   ]
+
 }
