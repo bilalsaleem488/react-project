@@ -12,3 +12,7 @@ export const getPartsApi = () => {
 export const getListingsApi = () => {
   return api.get("/listings");
 };
+
+export const getUsersApi = () => {
+  return api.get("/users");
+};

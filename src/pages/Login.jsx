@@ -1,28 +1,47 @@
 import { useState } from "react";
 import { useNavigate } from "react-router-dom";
-import axios from "axios";
-
-const api = axios.create({
-  baseURL: import.meta.env.VITE_API_URL,
-});
+// import { getUsersApi } from "../api/Api";
+import { userValidate } from "../api/Auth";
 
 const Login = () => {
-  const [username, setName] = useState("");
-  const [password, setPassword] = useState("");
+  const [loginFormData, setLoginFormData] = useState({
+    username: "",
+    password: "",
+  });
+
   const navigate = useNavigate();
+
+  const handleChange = (e) => {
+    setLoginFormData((loginFormData) => ({
+      ...loginFormData,
+      [e.target.name]: e.target.value,
+    }));
+  };
 
   const handleLogin = async (e) => {
     e.preventDefault();
-    const response = await api.get("/users");
-    const user = response.data.find(
-      (user) => user.username === username && user.password === password,
+    const response = await userValidate(
+      loginFormData.username,
+      loginFormData.password,
     );
-    if (user) {
-      localStorage.setItem("isLoggedIn", "true");
+    if (response.users) {
       navigate("/home");
     } else {
-      alert("Wrong username or password!");
+      alert("wrong");
     }
+
+    // const response = await getUsersApi();
+    // const user = response.data.find(
+    //   (user) =>
+    //     user.username === loginFormData.username &&
+    //     user.password === loginFormData.password,
+    // );
+    // if (user) {
+    //   localStorage.setItem("isLoggedIn", "true");
+    //   navigate("/home");
+    // } else {
+    //   alert("Wrong username or password!");
+    // }
   };
   return (
     <main className="flex min-h-screen items-center justify-center bg-[#2f3541] px-4 py-8">
@@ -49,11 +68,13 @@ const Login = () => {
               </svg>
             </span>
             <input
-              value={username}
+              id="username"
+              name="username"
+              value={loginFormData.username}
               type="text"
               placeholder="Username"
               required
-              onChange={(e) => setName(e.target.value)}
+              onChange={handleChange}
               className="h-10 min-w-0 flex-1 rounded-r-sm bg-[#e8f0fe] px-3 text-md text-black outline-none ring-2 ring-[#e8f0fe] focus:ring-2 focus:ring-[#ff9600]"
             />
           </div>
@@ -72,11 +93,13 @@ const Login = () => {
               </svg>
             </span>
             <input
-              value={password}
+              id="password"
+              name="password"
+              value={loginFormData.password}
               type="password"
               placeholder="Password"
               required
-              onChange={(e) => setPassword(e.target.value)}
+              onChange={handleChange}
               className="h-10 min-w-0 flex-1 rounded-r-sm bg-[#e8f0fe] px-3 text-md text-black outline-none ring-2 ring-[#e8f0fe] focus:ring-2 focus:ring-[#ff9600]"
             />
           </div>
